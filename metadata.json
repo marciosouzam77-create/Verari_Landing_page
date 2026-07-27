@@ -1,0 +1,6 @@
+{
+  "name": "Verari AutoSmart",
+  "description": "Plataforma comercial Verari AutoSmart com planos Start, Pro e Premium, formulário de demonstração com integração WhatsApp, checkout Stripe, página de confirmação e Dashboard Administrativo para gestão de assinaturas e usuários.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
